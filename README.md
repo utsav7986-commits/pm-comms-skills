@@ -3,7 +3,7 @@
 **Eight AI skills that help you write like a good product manager: PRDs, AI PRDs, updates and stories.**
 Free. No coding. Works in the free [OpenCode](https://opencode.ai/download) desktop app.
 
-> Built for the Airtribe Product Management course, Week 6: *Effective Communication as a PM*.
+> Built for **Airtribe's PM Launchpad** program, for Week 6: *Effective Communication as a PM*. Free for anyone to use.
 
 ---
 

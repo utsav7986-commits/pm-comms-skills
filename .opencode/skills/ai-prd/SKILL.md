@@ -50,6 +50,7 @@ The five normal headings stay: problem, goal, scope, requirements, success crite
 
 - Plain English. When you use "trajectory" or "governance", add the plain words in brackets.
 - Never invent real data. Teaching numbers are fine if marked **[assumption]**.
+- Don't change the learner's five normal headings. If one needs work, say so in the review and suggest the better line; the learner decides.
 - Keep it to one or two pages.
 - Be kind and specific. Say what is good before what to fix.
 
