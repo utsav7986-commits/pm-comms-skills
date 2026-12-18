@@ -1,0 +1,46 @@
+
+> build · deepseek-v4.1-flash-free
+I'll load the comms-check skill and run this message through it.
+→ Skill "comms-check" 
+> build · deepseek-v4.1-flash-free
+**Verdict: don't post it as written.** It reads like a rumour, not a status. Two of the five checks fail outright.
+
+**The five checks**
+
+- **Audience — Fix.** Written for your team, not the whole company. "the checkout stuff" and "push the launch" assume everyone knows what launch. Half the room won't.
+- **Objective — Missing.** No clear ask. "Thoughts?" asks 200 people to weigh in on a decision they don't own. [need: what do you actually want — awareness, or input from specific people?]
+- **Approach — Fix.** A possible launch slip in #general will be read as "the launch is delayed", and screenshotted. "Might need to" in a company-wide channel is the wrong place for a maybe.
+- **Clarity — Fix.** Four vague words in three sentences: "some issues", "some users", "a bit", "soon". Nobody can tell if the launch moved or not.
+- **Follow-through — Missing.** No date for the next update, no owner, no place to ask.
+
+**Top 3 fixes**
+
+1. **Now:** "we might need to push the launch a bit, will update soon" → **Better:** lead with the status, then the decision date. "Launch is still set for **[need: date]**. We'll confirm by **[need: day/time]** whether it moves." → the bottom line must be line one, not line three.
+2. **Now:** "some issues, some users are seeing errors" → **Better:** one concrete impact line. "About **[need: % or count]** of checkout attempts are failing." → vague scale makes people assume the worst.
+3. **Now:** "Thoughts?" → **Better:** say what you want from readers. "No action needed — questions in the thread." Or name the two people whose input you want.
+
+**Also:** if this is still a maybe, #general is the wrong channel. Take it to your launch channel or your manager first, and post to #general only when there's a decision.
+
+Want me to rewrite it with these fixes?
+✗ Asked 1 question failed
+Error: This non-interactive run cannot ask the user questions, so the question was cancelled. Continue without an answer; make reasonable assumptions and state them.
+> build · deepseek-v4.1-flash-free
+*(Question tool isn't available in this run, so I've assumed you want the rewrite. Here it is.)*
+
+**Rewrite for #general — fill the three blanks:**
+
+> **Checkout launch: still on for [date], decision by [day]**
+>
+> We're seeing errors on a small share of checkout attempts — roughly [% or count]. It's not a blocker yet, and we're still on for [date].
+>
+> I'll confirm here by [day/time] whether the date holds. No action needed — ask in the thread if you have questions.
+
+**What changed**
+- Status is now line one, so nobody has to guess.
+- "Some users" became one number, so people don't assume the worst.
+- "Thoughts?" became "no action needed", so the company isn't invited into a decision.
+- Next update has a day and a time.
+
+**If it's still a real maybe, don't post this.** Post to your launch channel instead, and put the decision date in #general only when you have one.
+
+Next step: give me the launch date, the error scale and the update time, and I'll fill it in.

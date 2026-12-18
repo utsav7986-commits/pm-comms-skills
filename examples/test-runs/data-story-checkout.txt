@@ -1,0 +1,26 @@
+
+> build · deepseek-v4.1-flash-free
+→ Skill "data-story" 
+> build · deepseek-v4.1-flash-free
+**Headline:** The new checkout is buying first orders with second ones: repeat orders fell 41% → 34% in four weeks, while conversion rose only 3.1% → 3.4%.
+
+**So what:** +0.3 points on first purchase, −7 points on customers who come back. Repeat buyers carry the margin, so this probably costs money even though the top line looks better.
+
+**Evidence** (4 weeks, 120k users, since 1 Nov):
+- Conversion +0.3 points (about +10% relative).
+- Repeat orders in 30 days −7 points (about −17% relative).
+- Payment support tickets +20%.
+
+**Limits:**
+- Four weeks is short; the 30-day window is still filling, so 34% may rise.
+- The three moved together. This does not prove checkout caused it — November seasonality and a payment fault are live alternatives.
+- No holdout group, so no clean baseline.
+
+**Recommendation:** Don't decide keep-or-kill on this data. Hold the rollout, run a 50/50 holdout for two weeks, and fix the top payment ticket theme first.
+- **A (recommended):** hold + holdout test.
+- **B:** revert now — safest for revenue, loses the conversion gain.
+- **C:** roll out and watch — fastest, riskiest.
+
+**Chart:** A dumbbell chart of the two rates, before vs after, on one scale. It shows the small gain and the big loss side by side, which is the whole decision.
+
+**Next step:** Analytics sets up the 50/50 holdout by Fri 19 Dec; PM brings payment ticket themes Mon 22 Dec.
