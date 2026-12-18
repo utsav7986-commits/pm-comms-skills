@@ -1,0 +1,30 @@
+[0m
+> build · deepseek-v4.1-flash-free
+[0m→ [0mSkill "prd" 
+> build · deepseek-v4.1-flash-free
+**Bottom line:** Good start — it is short and plain-spoken, but it is not yet testable. The problem and goal are vague, scope is missing, and the seven requirements are too many and mostly not measurable.
+
+**Verdict by heading**
+- **Problem — Fix.** “Booking movies is hard” does not say who has the pain, or which part hurts: finding showtimes, picking seats, or paying.
+- **Goal — Fix.** “Easier and better” is two outcomes and has no number or date. Pick one outcome you can measure.
+- **Scope — Missing.** There is no list of what you will **not** build in this version. “All cinemas” and “all languages” make the first version unlimited.
+- **Requirements — Fix.** Seven is too many; aim for 3–5. “Good seats,” “fast,” and “all languages” cannot be marked done or not done as written.
+- **Success criteria — Fix.** “Users like it” has no number and no date.
+
+**Top 3 fixes**
+1. **Goal: make it one measurable outcome.**
+   - Current: `Goal: make movie booking easier and better for users.`
+   - Better: `Goal: a user can find a showtime, pick seats, and pay in one chat in under [target] minutes by [date].`
+2. **Scope + requirements: cut to 3–5 testable musts and say what is out.**
+   - Current: `Requirements: find good seats, be fast, handle payments, support all cinemas, send reminders, suggest snacks, work in all languages.`
+   - Better: `We build: showtime and seat search for [cinema list], payment in chat, and reminders in [language list]. We won't build: snack ordering, other cinemas, or other languages in v1.`
+   - Better requirements: `1. Shows the showtime, seats, and total price before payment. 2. Completes booking and payment in one chat in under [target] minutes. 3. Sends a reminder [X] hours before showtime.`
+3. **Success criteria: add numbers and a date.**
+   - Current: `Success: users like it.`
+   - Better: `By [date], [X]% of bookings finish in under [target] minutes, and [Y]% of users book again within [Z] days.`
+
+**One question that would improve this most:** Who is the first user you are building for, and what is the single hardest step they face today?
+
+Muse is an AI agent, so next, try **@ai-prd** after this is sharpened.
+
+Want me to apply these fixes, or will you edit it yourself?

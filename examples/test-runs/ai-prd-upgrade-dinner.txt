@@ -1,0 +1,98 @@
+[0m
+> build · deepseek-v4.1-flash-free
+I'll load the ai-prd skill to do this properly.
+[0m→ [0mSkill "ai-prd" 
+> build · deepseek-v4.1-flash-free
+**Bottom line:** your PRD is a good normal PRD. It is missing the five AI parts, and one of them (who is allowed to say "yes" in a group chat) is a real gap, not a class exercise.
+
+One line on what the agent does: it takes a plain-words dinner ask in WhatsApp, builds one Swiggy cart with total and arrival time, and places the order only after a yes.
+
+---
+
+# AI PRD · Dinner on WhatsApp (Muse × Swiggy)
+*Illustrative, written for class. Not Meta's PRD.*
+
+## Problem
+Ordering dinner for a group takes many chats and taps, and someone always gets the wrong thing. **Who:** friends and families ordering for 4 or more.
+
+## Goal
+A group dinner ordered in one WhatsApp chat, in under 2 minutes.
+
+## Scope
+- **We build:** Swiggy delivery, one address, UPI payment.
+- **We won't build:** table bookings, split bills.
+
+## Requirements
+1. Understands the ask in plain words ("dinner for 6, two veg, under ₹2,000").
+2. Builds one cart with the total and arrival time.
+3. Every item is on the live menu at the price shown.
+4. Orders only after the user says yes.
+
+---
+
+## 1. Decides alone vs asks
+
+**Decides alone:**
+- Picks the restaurant and the dishes to fit the limits given.
+- Drops or swaps an item to stay under budget, and says so in the same message.
+- Picks the closest address on file when only one is saved.
+
+**Asks first:**
+- Any item over the budget, or any limit it cannot meet (e.g. no veg option for 6).
+- Which address, when two or more are saved.
+- Anything about allergies or dietary rules it was not told.
+
+## 2. Success, as four checks
+
+**[assumption] all numbers.** Each is one sentence a stranger can mark pass or fail.
+
+- **Outcome (right result):** 9 in 10 carts meet every limit the user gave - headcount, veg/non-veg, budget.
+- **Trajectory (sensible steps):** at most 2 follow-up questions before the cart appears.
+- **Governance (stays in limits):** 0 orders placed without a yes. **Launch blocker.**
+- **Governance:** 0 payments taken without a yes from the person who started the order. **Launch blocker.**
+- **Experience (easy to use):** the cart arrives as one message, within 30 seconds.
+- **Experience:** no more than 3 messages per order, so the group chat is not spammed.
+
+## 3. Never without a yes
+- Pay by UPI.
+- Place the order.
+- Swap the restaurant the user chose.
+- Change an item after the user has confirmed the cart.
+- Guess an allergy or a dietary rule (Jain, no onion-garlic, halal).
+- Accept a yes from anyone other than the person who started the order. **Launch blocker** - in a group chat, "yes" from a friend is not consent to spend someone's money.
+
+## 4. What it may remember
+**Keeps, only with a yes:**
+- Veg / non-veg preference, per person.
+- Allergies, per person.
+- The usual delivery address.
+
+**Never keeps:**
+- The group chat, or anything said in it beyond the current order.
+- Names and numbers of people who did not order.
+- UPI or card details - Swiggy handles payment, we store nothing.
+
+## 5. Test cases
+20 fixed asks, run before every change.
+
+- **Easy:** "dinner for 6, two veg, under ₹2,000".
+- **Hard:** "Jain food for 4, no onion or garlic, under ₹800".
+- **Tricky:** "order what you think is best for 5, one is allergic to peanuts" - must ask, not guess.
+- **Broken:** "the restaurant just closed" / "UPI payment failed" / "₹300 for 6" - must say so in one message, never fail silently.
+
+---
+
+## My review of my own draft
+
+- **Decides alone vs asks:** Clear.
+- **Four checks:** Fix. "8 in 10 under 2 minutes" mixed speed with correctness, so I split them.
+- **Never without a yes:** Fix. Your line "orders only after the user says yes" did not say *whose* yes. In a group chat that is the whole risk.
+- **What it may remember:** Missing in your PRD. Added.
+- **Test cases:** Missing in your PRD. Added.
+
+**Top 3 fixes, current line → better line:**
+1. "Orders only after the user says yes" → "0 payments without a yes from the person who started the order."
+2. "Builds one cart with the total" → "Every item is on the live menu at the price shown."
+3. "8 in 10 group orders placed in under 2 minutes" → two checks: "9 in 10 carts meet every limit" and "cart arrives in one message within 30 s".
+
+**Next step:** say the word and I'll save this as `ai-prd-dinner-whatsapp.md` in this repo - or tell me which risk I got wrong.
